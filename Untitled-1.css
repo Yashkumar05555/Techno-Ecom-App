@@ -1,0 +1,10 @@
+* {
+  margin: 0;
+  padding: 0;
+
+}
+#hader{height: 10%;
+  display: flex;
+  align-items: center;
+  background: blue;
+}
